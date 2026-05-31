@@ -1,0 +1,6 @@
+{
+  "name": "SaaS Invoice & Customer Manager",
+  "description": "GST-ready invoicing, customer CRM, payment collection tracking, and automated reminders dashboard for small businesses with a freemium subscription model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
